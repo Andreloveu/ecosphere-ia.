@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+dataset_descartado/
+despliegue_hf/
+*.log
+*.docx

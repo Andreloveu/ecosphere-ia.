@@ -1,0 +1,65 @@
+{
+  "fecha": "2026-11-26T23:30:35",
+  "fotos_prueba": 15,
+  "exactitud": 0.7333,
+  "por_clase": {
+    "aserrin": {
+      "fotos_prueba": 4,
+      "precision": 0.8,
+      "sensibilidad": 1.0,
+      "f1": 0.889
+    },
+    "corteza": {
+      "fotos_prueba": 3,
+      "precision": 0.667,
+      "sensibilidad": 0.667,
+      "f1": 0.667
+    },
+    "recortes": {
+      "fotos_prueba": 2,
+      "precision": 0.5,
+      "sensibilidad": 1.0,
+      "f1": 0.667
+    },
+    "viruta": {
+      "fotos_prueba": 6,
+      "precision": 1.0,
+      "sensibilidad": 0.5,
+      "f1": 0.667
+    }
+  },
+  "clases": [
+    "aserrin",
+    "corteza",
+    "recortes",
+    "viruta"
+  ],
+  "matriz_confusion": [
+    [
+      4,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      2,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      2,
+      0
+    ],
+    [
+      0,
+      1,
+      2,
+      3
+    ]
+  ],
+  "pesos_imagenet": true,
+  "nota": "Medido con fotos que el modelo no vio durante el entrenamiento."
+}
